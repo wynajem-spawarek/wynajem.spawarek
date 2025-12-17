@@ -1,0 +1,121 @@
+# Gotowa strona HTML – Wynajem spawarek Lorch
+
+Poniżej znajduje się **kompletny plik `index.html`** – nowoczesna, efektowna strona typu ONE PAGE.
+
+**Założenia:**
+
+* Kolorystyka: czarny / grafit + czerwony akcent (industrial, premium)
+* Formularz kontaktowy + telefon
+* Responsywna (mobile / desktop)
+* Gotowa do wrzucenia na hosting
+
+---
+
+```html
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wynajem spawarek Lorch | Saprom S5 • TIG V 27</title>
+    <meta name="description" content="Profesjonalny wynajem spawarek Lorch Saprom S5 oraz TIG V 27. Sprzęt premium, elastyczne warunki, szybki kontakt.">
+    <style>
+        * {margin:0;padding:0;box-sizing:border-box;font-family:Arial, Helvetica, sans-serif}
+        body {background:#0f0f0f;color:#eaeaea;line-height:1.6}
+        a {color:#e10600;text-decoration:none}
+        header {min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#000,#1a1a1a)}
+        header h1 {font-size:3rem;margin-bottom:20px}
+        header p {font-size:1.2rem;margin-bottom:30px;color:#ccc}
+        .btn {display:inline-block;padding:15px 35px;border:2px solid #e10600;color:#fff;font-weight:bold;transition:.3s}
+        .btn:hover {background:#e10600}
+        section {padding:80px 10%}
+        h2 {font-size:2.2rem;margin-bottom:20px;color:#fff}
+        .features, .offer {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+        .card {background:#1a1a1a;padding:30px;border-radius:10px;box-shadow:0 0 20px rgba(0,0,0,.6)}
+        .card h3 {margin-bottom:15px;color:#e10600}
+        .contact {background:#141414}
+        form {max-width:600px;margin:auto;display:grid;gap:15px}
+        input, textarea {padding:15px;background:#0f0f0f;border:1px solid #333;color:#fff}
+        button {padding:15px;background:#e10600;border:none;color:#fff;font-size:1rem;cursor:pointer}
+        footer {background:#000;text-align:center;padding:30px;color:#777}
+        @media(max-width:768px){header h1{font-size:2.2rem}}
+    </style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>Profesjonalny wynajem spawarek Lorch</h1>
+        <p>Saprom S5 • TIG V 27 • Sprzęt klasy premium gotowy do pracy</p>
+        <a href="#kontakt" class="btn">Zapytaj o dostępność</a>
+    </div>
+</header>
+
+<section>
+    <h2>Dlaczego Lorch?</h2>
+    <div class="features">
+        <div class="card"><h3>Niemiecka jakość</h3><p>Precyzja, niezawodność i najwyższa kultura pracy.</p></div>
+        <div class="card"><h3>Sprzęt premium</h3><p>Profesjonalne spawarki używane w przemyśle.</p></div>
+        <div class="card"><h3>Gotowe do pracy</h3><p>Serwisowane, sprawdzone, przygotowane do wynajmu.</p></div>
+    </div>
+</section>
+
+<section>
+    <h2>Oferta wynajmu</h2>
+    <div class="offer">
+        <div class="card">
+            <h3>Lorch Saprom S5</h3>
+            <p>MIG/MAG – wysoka wydajność, stabilny łuk, idealna do produkcji i konstrukcji stalowych.</p>
+        </div>
+        <div class="card">
+            <h3>Lorch TIG V 27</h3>
+            <p>Precyzyjne spawanie TIG, stal nierdzewna, aluminium, prace serwisowe.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Warunki</h2>
+    <div class="features">
+        <div class="card"><h3>Elastyczny wynajem</h3><p>Dzień • Tydzień • Miesiąc</p></div>
+        <div class="card"><h3>Transport</h3><p>Możliwość dostawy do klienta.</p></div>
+        <div class="card"><h3>Wsparcie</h3><p>Pomoc techniczna podczas wynajmu.</p></div>
+    </div>
+</section>
+
+<section id="kontakt" class="contact">
+    <h2>Kontakt</h2>
+    <form action="https://formspree.io/f/XXXXYYYY" method="POST">
+        <input type="text" name="name" placeholder="Imię i nazwisko" required>
+        <input type="tel" name="phone" placeholder="Telefon" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <textarea name="message" rows="4" placeholder="Jaką spawarkę chcesz wynająć i na jak długo?" required></textarea>
+        <button type="submit">Wyślij zapytanie</button>
+    </form>
+    <p style="text-align:center;margin-top:20px">📞 Tel: <strong>XXX XXX XXX</strong></p>
+</section>
+
+<footer>
+    <p>© 2025 Wynajem spawarek Lorch | Strona HTML</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+## Instrukcja
+
+1. Skopiuj kod do pliku `index.html`
+2. Wstaw numer telefonu i dane
+3. Wrzuć na hosting (np. FTP)
+
+---
+
+Mogę następnie:
+
+* dodać **animacje scroll / JS**
+* podpiąć **wysyłkę formularza (PHP)**
+* zoptymalizować **SEO lokalne**
+* rozbić na **HTML + CSS + JS**
